@@ -1,15 +1,14 @@
 ---
-id: swiftdata.sorting
-type: concept
+type: Concept
 title: Sorting
 description: Ordering fetch and query results with sort descriptors.
 tags: [swiftdata, queries]
 prerequisites:
-  - swiftdata.fetch_descriptors
+  - concepts/fetch_descriptors
 related:
-  - swiftdata.filtering
-  - swiftdata.query_macro
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/filtering
+  - concepts/query_macro
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

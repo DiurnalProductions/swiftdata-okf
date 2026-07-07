@@ -1,16 +1,15 @@
 ---
-id: swiftdata.one_to_many
-type: concept
+type: Concept
 title: One-to-Many
 description: Collections of related objects owned or grouped by a parent model.
 tags: [swiftdata, relationships]
 prerequisites:
-  - swiftdata.one_to_one
+  - concepts/one_to_one
 related:
-  - swiftdata.many_to_many
-  - swiftdata.cascade_behavior
-  - swiftdata.relationship_costs
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/many_to_many
+  - concepts/cascade_behavior
+  - concepts/relationship_costs
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

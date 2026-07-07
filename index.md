@@ -1,3 +1,12 @@
+---
+okf_version: "0.1"
+id: swiftdata-okf
+name: SwiftData Knowledge Pack
+version: "0.1"
+description: "OKF knowledge base for SwiftData (models, relationships, queries, persistence, migrations, and architecture)"
+tags: [swiftdata, ios, database, persistence, swiftui]
+---
+
 # SwiftData Knowledge Pack
 
 SwiftData is **an object graph persistence framework that integrates deeply with Swift and SwiftUI.** It manages connected model objects with stable identity, tracks changes through a `ModelContext`, and persists object graphs to disk when you explicitly save. This pack teaches SwiftData-native mental models—not SQL tables or Core Data syntax comparisons.

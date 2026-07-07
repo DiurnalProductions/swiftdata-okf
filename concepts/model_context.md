@@ -1,16 +1,15 @@
 ---
-id: swiftdata.model_context
-type: concept
+type: Concept
 title: ModelContext
-description: The active workspace for object graphs, changes, and fetches.
+description: "The active workspace for object graphs, changes, and fetches."
 tags: [swiftdata, context, crud]
 prerequisites:
-  - swiftdata.model_container
+  - concepts/model_container
 related:
-  - swiftdata.insertion
-  - swiftdata.fetch_descriptors
-  - swiftdata.model_context_ownership
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/insertion
+  - concepts/fetch_descriptors
+  - concepts/model_context_ownership
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

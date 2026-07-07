@@ -1,16 +1,15 @@
 ---
-id: swiftdata.query_driven_views
-type: concept
+type: Concept
 title: Query-Driven Views
-description: Building SwiftUI interfaces primarily powered by @Query fetches.
+description: "Building SwiftUI interfaces primarily powered by @Query fetches."
 tags: [swiftdata, swiftui, queries]
 prerequisites:
-  - swiftdata.query_macro
-  - swiftdata.reactive_ui_updates
+  - concepts/query_macro
+  - concepts/reactive_ui_updates
 related:
-  - swiftdata.state_interaction
-  - swiftdata.filtering
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/state_interaction
+  - concepts/filtering
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

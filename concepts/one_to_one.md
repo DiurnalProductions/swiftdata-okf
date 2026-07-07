@@ -1,16 +1,15 @@
 ---
-id: swiftdata.one_to_one
-type: concept
+type: Concept
 title: One-to-One
 description: Single associated object references between model types.
 tags: [swiftdata, relationships]
 prerequisites:
-  - swiftdata.model_macro
-  - swiftdata.model_context
+  - concepts/model_macro
+  - concepts/model_context
 related:
-  - swiftdata.one_to_many
-  - swiftdata.inverse_relationships
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/one_to_many
+  - concepts/inverse_relationships
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

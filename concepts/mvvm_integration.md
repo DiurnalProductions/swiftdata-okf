@@ -1,17 +1,16 @@
 ---
-id: swiftdata.mvvm_integration
-type: concept
+type: Concept
 title: MVVM Integration
 description: Coordinating SwiftData models with view models and SwiftUI views.
 tags: [swiftdata, architecture, mvvm, swiftui]
 prerequisites:
-  - swiftdata.repositories
-  - swiftdata.separation_of_concerns
-  - swiftui.state
+  - concepts/repositories
+  - concepts/separation_of_concerns
+  - "swiftui-okf:concepts/state"
 related:
-  - swiftdata.dependency_injection
-  - swiftdata.state_interaction
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/dependency_injection
+  - concepts/state_interaction
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

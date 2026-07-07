@@ -1,15 +1,14 @@
 ---
-id: swiftdata.many_to_many
-type: concept
+type: Concept
 title: Many-to-Many
 description: Bidirectional associations where multiple instances relate to multiple instances.
 tags: [swiftdata, relationships]
 prerequisites:
-  - swiftdata.one_to_many
+  - concepts/one_to_many
 related:
-  - swiftdata.inverse_relationships
-  - swiftdata.relationship_costs
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/inverse_relationships
+  - concepts/relationship_costs
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

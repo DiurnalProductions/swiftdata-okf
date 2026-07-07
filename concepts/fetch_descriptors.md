@@ -1,16 +1,15 @@
 ---
-id: swiftdata.fetch_descriptors
-type: concept
+type: Concept
 title: Fetch Descriptors
 description: Imperative configuration for fetching model objects from a context.
 tags: [swiftdata, queries, fetch]
 prerequisites:
-  - swiftdata.model_context
+  - concepts/model_context
 related:
-  - swiftdata.filtering
-  - swiftdata.sorting
-  - swiftdata.query_macro
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/filtering
+  - concepts/sorting
+  - concepts/query_macro
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

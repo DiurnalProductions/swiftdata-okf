@@ -1,18 +1,17 @@
 ---
-id: swiftdata.persistence_lifecycle
-type: concept
+type: Concept
 title: Persistence Lifecycle
 description: Stages persisted objects pass through from creation to deletion.
 tags: [swiftdata, lifecycle, fundamentals]
 prerequisites:
-  - swiftdata.object_graphs
-  - swiftdata.identity_vs_values
-  - swiftdata.persistence_layer
+  - concepts/object_graphs
+  - concepts/identity_vs_values
+  - concepts/persistence_layer
 related:
-  - swiftdata.insertion
-  - swiftdata.deletion
-  - swiftdata.save_lifecycle
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/insertion
+  - concepts/deletion
+  - concepts/save_lifecycle
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

@@ -1,16 +1,15 @@
 ---
-id: swiftdata.lazy_loading
-type: concept
+type: Concept
 title: Lazy Loading
 description: Deferred materialization of relationship data in the object graph.
 tags: [swiftdata, performance, relationships]
 prerequisites:
-  - swiftdata.one_to_many
-  - swiftdata.model_context
+  - concepts/one_to_many
+  - concepts/model_context
 related:
-  - swiftdata.relationship_costs
-  - swiftdata.fetch_efficiency
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/relationship_costs
+  - concepts/fetch_efficiency
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

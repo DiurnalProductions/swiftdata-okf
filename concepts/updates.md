@@ -1,16 +1,15 @@
 ---
-id: swiftdata.updates
-type: concept
+type: Concept
 title: Updates
 description: Mutating tracked properties on persisted model objects.
 tags: [swiftdata, crud, updates]
 prerequisites:
-  - swiftdata.insertion
-  - swiftdata.model_context
+  - concepts/insertion
+  - concepts/model_context
 related:
-  - swiftdata.save_semantics
-  - swiftdata.reactive_updates
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/save_semantics
+  - concepts/reactive_updates
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

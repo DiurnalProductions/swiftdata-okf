@@ -1,15 +1,14 @@
 ---
-id: swiftdata.separation_of_concerns
-type: concept
+type: Concept
 title: Separation of Concerns
 description: Keeping persistence logic distinct from UI and domain presentation.
 tags: [swiftdata, architecture]
 prerequisites:
-  - swiftdata.repositories
+  - concepts/repositories
 related:
-  - swiftdata.mvvm_integration
-  - swiftdata.persistence_boundaries
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/mvvm_integration
+  - concepts/persistence_boundaries
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

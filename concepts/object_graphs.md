@@ -1,16 +1,15 @@
 ---
-id: swiftdata.object_graphs
-type: concept
+type: Concept
 title: Object Graphs
-description: SwiftData persists interconnected model objects as an object graph, not relational tables.
+description: "SwiftData persists interconnected model objects as an object graph, not relational tables."
 tags: [swiftdata, object-graph, fundamentals]
 prerequisites:
-  - swift.classes
+  - "swift-okf:concepts/classes"
 related:
-  - swiftdata.persistence_layer
-  - swiftdata.identity_vs_values
-  - swiftdata.object_graph_vs_relational
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/persistence_layer
+  - concepts/identity_vs_values
+  - concepts/object_graph_vs_relational
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

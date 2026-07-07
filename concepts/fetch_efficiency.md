@@ -1,16 +1,15 @@
 ---
-id: swiftdata.fetch_efficiency
-type: concept
+type: Concept
 title: Fetch Efficiency
 description: Patterns for minimizing store access and object materialization.
 tags: [swiftdata, performance, queries]
 prerequisites:
-  - swiftdata.fetch_descriptors
-  - swiftdata.relationship_costs
+  - concepts/fetch_descriptors
+  - concepts/relationship_costs
 related:
-  - swiftdata.filtering
-  - swiftdata.memory_considerations
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/filtering
+  - concepts/memory_considerations
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

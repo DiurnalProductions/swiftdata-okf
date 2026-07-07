@@ -1,16 +1,15 @@
 ---
-id: swiftdata.environment_integration
-type: concept
+type: Concept
 title: Environment Integration
 description: Connecting ModelContainer and ModelContext to the SwiftUI environment.
 tags: [swiftdata, swiftui, environment]
 prerequisites:
-  - swiftdata.model_context
-  - swiftui.environment
+  - concepts/model_context
+  - "swiftui-okf:concepts/environment"
 related:
-  - swiftdata.environment_propagation
-  - swiftdata.query_macro
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/environment_propagation
+  - concepts/query_macro
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

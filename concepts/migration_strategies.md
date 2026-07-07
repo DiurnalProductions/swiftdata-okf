@@ -1,16 +1,15 @@
 ---
-id: swiftdata.migration_strategies
-type: concept
+type: Concept
 title: Migration Strategies
-description: Choosing lightweight, staged, or custom migration approaches for schema changes.
+description: "Choosing lightweight, staged, or custom migration approaches for schema changes."
 tags: [swiftdata, migrations]
 prerequisites:
-  - swiftdata.migration_stages
-  - swiftdata.compatibility
+  - concepts/migration_stages
+  - concepts/compatibility
 related:
-  - swiftdata.schema_evolution
-  - swiftdata.model_container
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/schema_evolution
+  - concepts/model_container
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

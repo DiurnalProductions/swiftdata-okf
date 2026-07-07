@@ -1,16 +1,15 @@
 ---
-id: swiftdata.persistence_layer
-type: concept
+type: Concept
 title: Persistence Layer
-description: Where SwiftData fits between your app logic, SwiftUI, and on-disk storage.
+description: "Where SwiftData fits between your app logic, SwiftUI, and on-disk storage."
 tags: [swiftdata, architecture, fundamentals]
 prerequisites:
-  - swiftdata.object_graphs
+  - concepts/object_graphs
 related:
-  - swiftdata.model_container
-  - swiftdata.persistence_boundaries
-  - swiftdata.swiftdata_vs_core_data
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/model_container
+  - concepts/persistence_boundaries
+  - concepts/swiftdata_vs_core_data
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

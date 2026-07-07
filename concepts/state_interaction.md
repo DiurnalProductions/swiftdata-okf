@@ -1,16 +1,15 @@
 ---
-id: swiftdata.state_interaction
-type: concept
+type: Concept
 title: State Interaction
-description: Combining @Query, @State, @Bindable, and modelContext in SwiftUI views.
+description: "Combining @Query, @State, @Bindable, and modelContext in SwiftUI views."
 tags: [swiftdata, swiftui, state]
 prerequisites:
-  - swiftdata.query_driven_views
-  - swiftui.state
+  - concepts/query_driven_views
+  - "swiftui-okf:concepts/state"
 related:
-  - swiftdata.reactive_ui_updates
-  - swiftdata.updates
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/reactive_ui_updates
+  - concepts/updates
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

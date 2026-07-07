@@ -1,16 +1,15 @@
 ---
-id: swiftdata.repositories
-type: concept
+type: Concept
 title: Repositories
 description: Encapsulating SwiftData access behind a domain-facing API.
 tags: [swiftdata, architecture, repositories]
 prerequisites:
-  - swiftdata.model_context
-  - swiftdata.save_semantics
+  - concepts/model_context
+  - concepts/save_semantics
 related:
-  - swiftdata.separation_of_concerns
-  - swiftdata.dependency_injection
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/separation_of_concerns
+  - concepts/dependency_injection
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

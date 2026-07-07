@@ -1,16 +1,15 @@
 ---
-id: swiftdata.swiftdata_vs_core_data
-type: concept
+type: Concept
 title: SwiftData vs Core Data
 description: Conceptual differences between SwiftData and Core Data persistence models.
 tags: [swiftdata, comparison, core-data]
 prerequisites:
-  - swiftdata.object_graphs
-  - swiftdata.persistence_layer
+  - concepts/object_graphs
+  - concepts/persistence_layer
 related:
-  - swiftdata.object_graph_vs_relational
-  - swiftdata.persistence_boundaries
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/object_graph_vs_relational
+  - concepts/persistence_boundaries
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

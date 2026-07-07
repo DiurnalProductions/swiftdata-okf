@@ -1,16 +1,15 @@
 ---
-id: swiftdata.compatibility
-type: concept
+type: Concept
 title: Compatibility
 description: Lightweight versus complex schema changes and automatic migration eligibility.
 tags: [swiftdata, migrations]
 prerequisites:
-  - swiftdata.schema_evolution
-  - swiftdata.migration_stages
+  - concepts/schema_evolution
+  - concepts/migration_stages
 related:
-  - swiftdata.migration_strategies
-  - swiftdata.stored_properties
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/migration_strategies
+  - concepts/stored_properties
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

@@ -1,16 +1,15 @@
 ---
-id: swiftdata.insertion
-type: concept
+type: Concept
 title: Insertion
 description: Adding new model instances to a ModelContext and object graph.
 tags: [swiftdata, crud, insertion]
 prerequisites:
-  - swiftdata.model_context
+  - concepts/model_context
 related:
-  - swiftdata.updates
-  - swiftdata.save_semantics
-  - swiftdata.persistence_lifecycle
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/updates
+  - concepts/save_semantics
+  - concepts/persistence_lifecycle
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

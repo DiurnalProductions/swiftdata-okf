@@ -1,17 +1,16 @@
 ---
-id: swiftdata.query_macro
-type: concept
+type: Concept
 title: "@Query"
 description: Declarative SwiftUI property wrapper that fetches and observes model data.
 tags: [swiftdata, queries, swiftui]
 prerequisites:
-  - swiftdata.fetch_descriptors
-  - swiftui.state
+  - concepts/fetch_descriptors
+  - "swiftui-okf:concepts/state"
 related:
-  - swiftdata.reactive_updates
-  - swiftdata.query_driven_views
-  - swiftdata.filtering
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/reactive_updates
+  - concepts/query_driven_views
+  - concepts/filtering
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

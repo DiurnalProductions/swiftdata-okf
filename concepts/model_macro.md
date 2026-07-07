@@ -1,19 +1,18 @@
 ---
-id: swiftdata.model_macro
-type: concept
+type: Concept
 title: "@Model"
-description: The @Model macro transforms a Swift class into a SwiftData-persistent type.
+description: "The @Model macro transforms a Swift class into a SwiftData-persistent type."
 tags: [swiftdata, models, macro]
 prerequisites:
-  - swiftdata.object_graphs
-  - swift.classes
-  - swift.protocols
+  - concepts/object_graphs
+  - "swift-okf:concepts/classes"
+  - "swift-okf:concepts/protocols"
 related:
-  - swiftdata.stored_properties
-  - swiftdata.model_identity
-  - swiftdata.schema_evolution
-resource: https://developer.apple.com/documentation/swiftdata
-timestamp: 2026-01-01
+  - concepts/stored_properties
+  - concepts/model_identity
+  - concepts/schema_evolution
+resource: "https://developer.apple.com/documentation/swiftdata"
+timestamp: 2026-07-06
 ---
 
 ## Summary
@@ -22,7 +21,7 @@ timestamp: 2026-01-01
 
 ## Mental model
 
-Think of `@Model` as opting a class into the object graph system. The macro expands to make properties observable to SwiftData, enforces supported types, and connects the type to migration machinery. You declare *what* to persist; SwiftData decides *how* to map it to storage.
+Think of `@Model` as opting a class into the object graph system. The macro expands to make properties observable to SwiftData, enforces supported types, and connects the type to migration machinery. You declare *what* to persist; SwiftData decides *how* to map it to storage. From iOS 18 / macOS 15, `#Unique` declares compound uniqueness constraints and `#Index` declares indexes directly inside the model body.
 
 Models are reference types with identity—ideal for graphs with relationships and incremental updates.
 

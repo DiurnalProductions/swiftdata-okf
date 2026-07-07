@@ -1,8 +1,0 @@
-{
-  "id": "swiftdata-okf",
-  "name": "SwiftData Knowledge Pack",
-  "version": "0.1",
-  "description": "OKF knowledge base for SwiftData (models, relationships, queries, persistence, migrations, and architecture)",
-  "entry": "index.md",
-  "tags": ["swiftdata", "ios", "database", "persistence", "swiftui"]
-}

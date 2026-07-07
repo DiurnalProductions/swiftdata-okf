@@ -1,15 +1,14 @@
 ---
-id: swiftdata.inverse_relationships
-type: concept
+type: Concept
 title: Inverse Relationships
 description: Pairing relationship properties so both sides of a link stay consistent.
 tags: [swiftdata, relationships]
 prerequisites:
-  - swiftdata.one_to_many
+  - concepts/one_to_many
 related:
-  - swiftdata.one_to_one
-  - swiftdata.many_to_many
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/one_to_one
+  - concepts/many_to_many
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

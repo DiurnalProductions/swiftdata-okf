@@ -1,15 +1,14 @@
 ---
-id: swiftdata.object_graph_vs_relational
-type: concept
+type: Concept
 title: Object Graph vs Relational Thinking
 description: Why SwiftData favors navigable object graphs over table-oriented mental models.
 tags: [swiftdata, comparison, mental-model]
 prerequisites:
-  - swiftdata.object_graphs
+  - concepts/object_graphs
 related:
-  - swiftdata.swiftdata_vs_core_data
-  - swiftdata.persistence_boundaries
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/swiftdata_vs_core_data
+  - concepts/persistence_boundaries
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

@@ -1,15 +1,14 @@
 ---
-id: swiftdata.model_context_ownership
-type: concept
+type: Concept
 title: ModelContext Ownership
 description: Rules for which code owns and operates on a given ModelContext.
 tags: [swiftdata, concurrency, context]
 prerequisites:
-  - swiftdata.model_context
+  - concepts/model_context
 related:
-  - swiftdata.main_actor_considerations
-  - swiftdata.background_operations
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/main_actor_considerations
+  - concepts/background_operations
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

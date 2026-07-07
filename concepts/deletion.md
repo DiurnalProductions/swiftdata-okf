@@ -1,16 +1,15 @@
 ---
-id: swiftdata.deletion
-type: concept
+type: Concept
 title: Deletion
 description: Removing model instances from the context and store.
 tags: [swiftdata, crud, deletion]
 prerequisites:
-  - swiftdata.model_context
-  - swiftdata.one_to_many
+  - concepts/model_context
+  - concepts/one_to_many
 related:
-  - swiftdata.cascade_behavior
-  - swiftdata.save_semantics
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/cascade_behavior
+  - concepts/save_semantics
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

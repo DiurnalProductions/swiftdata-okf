@@ -1,16 +1,15 @@
 ---
-id: swiftdata.schema_evolution
-type: concept
+type: Concept
 title: Schema Evolution
-description: How @Model definitions map to versioned schemas that change over time.
+description: "How @Model definitions map to versioned schemas that change over time."
 tags: [swiftdata, migrations, schema]
 prerequisites:
-  - swiftdata.model_macro
-  - swiftdata.stored_properties
+  - concepts/model_macro
+  - concepts/stored_properties
 related:
-  - swiftdata.migration_stages
-  - swiftdata.compatibility
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/migration_stages
+  - concepts/compatibility
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

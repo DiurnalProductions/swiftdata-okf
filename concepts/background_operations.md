@@ -1,16 +1,15 @@
 ---
-id: swiftdata.background_operations
-type: concept
+type: Concept
 title: Background Operations
 description: Performing persistence work off the main thread with isolated ModelContexts.
 tags: [swiftdata, concurrency, background]
 prerequisites:
-  - swiftdata.model_context_ownership
-  - swiftdata.main_actor_considerations
+  - concepts/model_context_ownership
+  - concepts/main_actor_considerations
 related:
-  - swiftdata.synchronization
-  - swiftdata.fetch_efficiency
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/synchronization
+  - concepts/fetch_efficiency
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

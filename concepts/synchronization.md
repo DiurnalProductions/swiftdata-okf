@@ -1,16 +1,15 @@
 ---
-id: swiftdata.synchronization
-type: concept
+type: Concept
 title: Synchronization
 description: Merging and reconciling changes across ModelContext instances.
 tags: [swiftdata, concurrency, sync]
 prerequisites:
-  - swiftdata.background_operations
-  - swiftdata.save_semantics
+  - concepts/background_operations
+  - concepts/save_semantics
 related:
-  - swiftdata.model_identity
-  - swiftdata.reactive_updates
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/model_identity
+  - concepts/reactive_updates
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

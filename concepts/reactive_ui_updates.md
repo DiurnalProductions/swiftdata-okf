@@ -1,16 +1,15 @@
 ---
-id: swiftdata.reactive_ui_updates
-type: concept
+type: Concept
 title: Reactive UI Updates
 description: Automatic SwiftUI refresh when SwiftData models change in the context.
 tags: [swiftdata, swiftui, reactivity]
 prerequisites:
-  - swiftdata.reactive_updates
-  - swiftdata.environment_propagation
+  - concepts/reactive_updates
+  - concepts/environment_propagation
 related:
-  - swiftdata.query_driven_views
-  - swiftdata.state_interaction
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/query_driven_views
+  - concepts/state_interaction
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

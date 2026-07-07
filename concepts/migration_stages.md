@@ -1,15 +1,14 @@
 ---
-id: swiftdata.migration_stages
-type: concept
+type: Concept
 title: Migration Stages
 description: VersionedSchema and SchemaMigrationPlan for multi-step schema upgrades.
 tags: [swiftdata, migrations]
 prerequisites:
-  - swiftdata.schema_evolution
+  - concepts/schema_evolution
 related:
-  - swiftdata.compatibility
-  - swiftdata.migration_strategies
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/compatibility
+  - concepts/migration_strategies
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

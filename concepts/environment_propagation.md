@@ -1,16 +1,15 @@
 ---
-id: swiftdata.environment_propagation
-type: concept
+type: Concept
 title: Environment Propagation
 description: How ModelContainer and ModelContext flow through the SwiftUI view hierarchy.
 tags: [swiftdata, swiftui, environment]
 prerequisites:
-  - swiftdata.environment_integration
-  - swiftui.environment
+  - concepts/environment_integration
+  - "swiftui-okf:concepts/environment"
 related:
-  - swiftdata.reactive_ui_updates
-  - swiftdata.query_driven_views
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/reactive_ui_updates
+  - concepts/query_driven_views
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

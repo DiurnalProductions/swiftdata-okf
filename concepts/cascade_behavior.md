@@ -1,17 +1,16 @@
 ---
-id: swiftdata.cascade_behavior
-type: concept
+type: Concept
 title: Cascade Behavior
 description: Delete rules that govern what happens to related objects when a parent is removed.
 tags: [swiftdata, relationships, deletion]
 prerequisites:
-  - swiftdata.one_to_one
-  - swiftdata.one_to_many
-  - swiftdata.inverse_relationships
+  - concepts/one_to_one
+  - concepts/one_to_many
+  - concepts/inverse_relationships
 related:
-  - swiftdata.deletion
-  - swiftdata.persistence_lifecycle
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/deletion
+  - concepts/persistence_lifecycle
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

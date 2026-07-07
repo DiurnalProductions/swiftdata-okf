@@ -1,16 +1,15 @@
 ---
-id: swiftdata.filtering
-type: concept
+type: Concept
 title: Filtering
 description: Selecting subsets of the object graph with predicates.
 tags: [swiftdata, queries, predicates]
 prerequisites:
-  - swiftdata.fetch_descriptors
+  - concepts/fetch_descriptors
 related:
-  - swiftdata.sorting
-  - swiftdata.query_macro
-  - swiftdata.fetch_efficiency
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/sorting
+  - concepts/query_macro
+  - concepts/fetch_efficiency
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

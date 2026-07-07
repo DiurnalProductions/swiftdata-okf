@@ -1,16 +1,15 @@
 ---
-id: swiftdata.identity_vs_values
-type: concept
+type: Concept
 title: Identity vs Values
-description: Persisted SwiftData objects have stable identity; value semantics do not apply to tracked instances.
+description: "Persisted SwiftData objects have stable identity; value semantics do not apply to tracked instances."
 tags: [swiftdata, identity, fundamentals]
 prerequisites:
-  - swiftdata.object_graphs
-  - swift.classes
+  - concepts/object_graphs
+  - "swift-okf:concepts/classes"
 related:
-  - swiftdata.model_identity
-  - swiftdata.persistence_lifecycle
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/model_identity
+  - concepts/persistence_lifecycle
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

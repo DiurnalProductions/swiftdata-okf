@@ -1,16 +1,15 @@
 ---
-id: swiftdata.main_actor_considerations
-type: concept
+type: Concept
 title: MainActor Considerations
 description: Using ModelContext on the main actor for SwiftUI-safe persistence.
 tags: [swiftdata, concurrency, mainactor]
 prerequisites:
-  - swiftdata.model_context_ownership
-  - swift.async_await
+  - concepts/model_context_ownership
+  - "swift-okf:concepts/async_await"
 related:
-  - swiftdata.background_operations
-  - swiftdata.environment_propagation
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/background_operations
+  - concepts/environment_propagation
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

@@ -1,15 +1,14 @@
 ---
-id: swiftdata.stored_properties
-type: concept
+type: Concept
 title: Stored Properties
 description: Properties persisted by SwiftData on model types.
 tags: [swiftdata, models, properties]
 prerequisites:
-  - swiftdata.model_macro
+  - concepts/model_macro
 related:
-  - swiftdata.transient_properties
-  - swiftdata.schema_evolution
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/transient_properties
+  - concepts/schema_evolution
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

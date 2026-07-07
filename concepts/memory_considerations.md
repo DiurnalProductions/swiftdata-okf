@@ -1,15 +1,14 @@
 ---
-id: swiftdata.memory_considerations
-type: concept
+type: Concept
 title: Memory Considerations
 description: Keeping large object graphs and contexts within reasonable memory bounds.
 tags: [swiftdata, performance, memory]
 prerequisites:
-  - swiftdata.lazy_loading
+  - concepts/lazy_loading
 related:
-  - swiftdata.relationship_costs
-  - swiftdata.fetch_efficiency
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/relationship_costs
+  - concepts/fetch_efficiency
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

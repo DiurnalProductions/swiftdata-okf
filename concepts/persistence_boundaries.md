@@ -1,16 +1,15 @@
 ---
-id: swiftdata.persistence_boundaries
-type: concept
+type: Concept
 title: Persistence Boundaries
-description: Deciding what belongs in SwiftData versus network, files, or ephemeral state.
+description: "Deciding what belongs in SwiftData versus network, files, or ephemeral state."
 tags: [swiftdata, architecture, boundaries]
 prerequisites:
-  - swiftdata.model_context
-  - swiftdata.separation_of_concerns
+  - concepts/model_context
+  - concepts/separation_of_concerns
 related:
-  - swiftdata.swiftdata_vs_core_data
-  - swiftdata.object_graph_vs_relational
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/swiftdata_vs_core_data
+  - concepts/object_graph_vs_relational
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

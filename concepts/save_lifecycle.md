@@ -1,15 +1,14 @@
 ---
-id: swiftdata.save_lifecycle
-type: concept
+type: Concept
 title: Save Lifecycle
 description: When context changes become durable and how save interacts with the UI.
 tags: [swiftdata, save, lifecycle]
 prerequisites:
-  - swiftdata.model_context
+  - concepts/model_context
 related:
-  - swiftdata.save_semantics
-  - swiftdata.reactive_updates
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/save_semantics
+  - concepts/reactive_updates
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

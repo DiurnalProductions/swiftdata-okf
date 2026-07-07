@@ -1,16 +1,15 @@
 ---
-id: swiftdata.model_container
-type: concept
+type: Concept
 title: ModelContainer
-description: Configures schema, storage location, and cloud options for SwiftData.
+description: "Configures schema, storage location, and cloud options for SwiftData."
 tags: [swiftdata, container, schema]
 prerequisites:
-  - swiftdata.model_macro
+  - concepts/model_macro
 related:
-  - swiftdata.model_context
-  - swiftdata.schema_evolution
-  - swiftdata.dependency_injection
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/model_context
+  - concepts/schema_evolution
+  - concepts/dependency_injection
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

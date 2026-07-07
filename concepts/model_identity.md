@@ -1,16 +1,15 @@
 ---
-id: swiftdata.model_identity
-type: concept
+type: Concept
 title: Model Identity
 description: How SwiftData distinguishes and tracks individual model instances.
 tags: [swiftdata, identity, models]
 prerequisites:
-  - swiftdata.identity_vs_values
-  - swiftdata.model_macro
+  - concepts/identity_vs_values
+  - concepts/model_macro
 related:
-  - swiftdata.object_graphs
-  - swiftdata.synchronization
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/object_graphs
+  - concepts/synchronization
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

@@ -1,16 +1,15 @@
 ---
-id: swiftdata.dependency_injection
-type: concept
+type: Concept
 title: Dependency Injection
-description: Supplying ModelContainer, ModelContext, and repositories to features.
+description: "Supplying ModelContainer, ModelContext, and repositories to features."
 tags: [swiftdata, architecture, di]
 prerequisites:
-  - swiftdata.repositories
-  - swiftdata.model_container
+  - concepts/repositories
+  - concepts/model_container
 related:
-  - swiftdata.mvvm_integration
-  - swiftdata.environment_integration
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/mvvm_integration
+  - concepts/environment_integration
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

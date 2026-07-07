@@ -1,16 +1,15 @@
 ---
-id: swiftdata.reactive_updates
-type: concept
+type: Concept
 title: Reactive Updates
 description: How SwiftData notifies SwiftUI when the object graph changes.
 tags: [swiftdata, queries, swiftui, reactivity]
 prerequisites:
-  - swiftdata.query_macro
-  - swiftdata.model_context
+  - concepts/query_macro
+  - concepts/model_context
 related:
-  - swiftdata.reactive_ui_updates
-  - swiftdata.save_lifecycle
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/reactive_ui_updates
+  - concepts/save_lifecycle
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

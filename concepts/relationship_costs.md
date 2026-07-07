@@ -1,16 +1,15 @@
 ---
-id: swiftdata.relationship_costs
-type: concept
+type: Concept
 title: Relationship Costs
 description: Memory and I/O impact of traversing and maintaining relationship edges.
 tags: [swiftdata, performance, relationships]
 prerequisites:
-  - swiftdata.one_to_many
-  - swiftdata.lazy_loading
+  - concepts/one_to_many
+  - concepts/lazy_loading
 related:
-  - swiftdata.memory_considerations
-  - swiftdata.fetch_efficiency
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/memory_considerations
+  - concepts/fetch_efficiency
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

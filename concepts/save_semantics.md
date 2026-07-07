@@ -1,18 +1,17 @@
 ---
-id: swiftdata.save_semantics
-type: concept
+type: Concept
 title: Save Semantics
-description: Explicit persistence, error handling, and transactional behavior of ModelContext.save().
+description: "Explicit persistence, error handling, and transactional behavior of ModelContext.save()."
 tags: [swiftdata, crud, save]
 prerequisites:
-  - swiftdata.insertion
-  - swiftdata.updates
-  - swiftdata.deletion
-  - swiftdata.save_lifecycle
+  - concepts/insertion
+  - concepts/updates
+  - concepts/deletion
+  - concepts/save_lifecycle
 related:
-  - swiftdata.synchronization
-  - swiftdata.repositories
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/synchronization
+  - concepts/repositories
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 

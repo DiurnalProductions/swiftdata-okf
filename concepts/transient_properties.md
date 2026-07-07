@@ -1,16 +1,15 @@
 ---
-id: swiftdata.transient_properties
-type: concept
+type: Concept
 title: Transient Properties
 description: Non-persisted state on model objects.
 tags: [swiftdata, models, properties]
 prerequisites:
-  - swiftdata.model_macro
-  - swiftdata.stored_properties
+  - concepts/model_macro
+  - concepts/stored_properties
 related:
-  - swiftdata.stored_properties
-  - swiftdata.memory_considerations
-resource: https://developer.apple.com/documentation/swiftdata
+  - concepts/stored_properties
+  - concepts/memory_considerations
+resource: "https://developer.apple.com/documentation/swiftdata"
 timestamp: 2026-01-01
 ---
 
